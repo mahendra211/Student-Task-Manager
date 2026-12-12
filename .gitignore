@@ -1,0 +1,296 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║                   STUDENT TASK MANAGER                       ║
+# ║              Repository Protection & Hygiene                ║
+# ╠══════════════════════════════════════════════════════════════╣
+# ║  Author      : Mahendra Bikram Singh                         ║
+# ║  Version     : 1.0.0                                         ║
+# ║  Environment : Cross-Platform Web Development                ║
+# ║  Academic    : BSc. CSIT | 5th Semester                       ║
+# ║  Laboratory  : Lab 1 - Git and GitHub                        ║
+# ╚══════════════════════════════════════════════════════════════╝
+
+# ┌──────────────────────────────────────────────────────────────┐
+# │                     DESIGN PRINCIPLES                        │
+# ├──────────────────────────────────────────────────────────────┤
+# │  01. Protect sensitive information                           │
+# │  02. Maintain a clean repository                            │
+# │  03. Ensure cross-platform compatibility                    │
+# │  04. Exclude generated and temporary artifacts               │
+# │  05. Preserve reproducible development environments          │
+# └──────────────────────────────────────────────────────────────┘
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  01 │ SECURITY & ENVIRONMENT VARIABLES
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Authentication and credentials
+credentials.json
+service-account.json
+secrets.json
+secrets/
+credentials/
+.ssh/
+
+# Local configuration
+config.local.json
+config.local.js
+*.local
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  02 │ PACKAGE & DEPENDENCY MANAGEMENT
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+node_modules/
+bower_components/
+jspm_packages/
+.pnpm-store/
+
+# Package manager caches
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/install-state.gz
+
+# Preserve dependency lockfiles for reproducible builds.
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  03 │ BUILD & DISTRIBUTION ARTIFACTS
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+dist/
+build/
+out/
+.output/
+
+# Future framework support
+.next/
+.nuxt/
+.svelte-kit/
+.astro/
+
+# TypeScript build information
+*.tsbuildinfo
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  04 │ CACHE & PERFORMANCE ARTIFACTS
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+.cache/
+.parcel-cache/
+.turbo/
+.vite/
+
+.eslintcache
+.stylelintcache
+
+*.cache
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  05 │ LOGGING & DIAGNOSTICS
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+logs/
+*.log
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Diagnostic reports
+report.[0-9]*.json
+*.stackdump
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  06 │ TESTING & QUALITY ASSURANCE
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+playwright/.cache/
+
+cypress/screenshots/
+cypress/videos/
+
+*.lcov
+.junit/
+
+# Preserve test source files and test configurations.
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  07 │ DEVELOPMENT ENVIRONMENTS & EDITORS
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-workspace
+
+# Vim and other editors
+*.swp
+*.swo
+*.swn
+.history/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  08 │ WINDOWS SYSTEM ARTIFACTS
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  09 │ MACOS SYSTEM ARTIFACTS
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+._*
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  10 │ LINUX SYSTEM ARTIFACTS
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+.directory
+.Trash-*/
+.nfs*
+*~
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  11 │ TEMPORARY FILES & BACKUPS
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+tmp/
+temp/
+.tmp/
+.temp/
+backup/
+backups/
+
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  12 │ LOCAL DATABASES & RUNTIME ARTIFACTS
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+*.pid
+*.pid.lock
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  13 │ CLOUD & DEPLOYMENT ENVIRONMENTS
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+.vercel/
+.netlify/
+.firebase/
+.serverless/
+.wrangler/
+.aws/
+.terraform/
+
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.example.tfvars
+
+docker-compose.override.yml
+
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  14 │ PROJECT FILE PRESERVATION
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# Essential documentation
+!/README.md
+!/LICENSE
+!/CHANGELOG.md
+!/CONTRIBUTING.md
+!/SECURITY.md
+
+# Repository configuration
+!/.gitignore
+!/.gitattributes
+!/.editorconfig
+
+# Dependency manifests and lockfiles
+!/package.json
+!/package-lock.json
+!/yarn.lock
+!/pnpm-lock.yaml
+
+# GitHub workflows and collaboration templates
+# These remain tracked unless another ignore rule applies.
+
+
+# ╔══════════════════════════════════════════════════════════════╗
+# ║                    REPOSITORY POLICY                         ║
+# ╠══════════════════════════════════════════════════════════════╣
+# ║  ✓ Commit source code and essential documentation            ║
+# ║  ✓ Preserve dependency manifests and lockfiles               ║
+# ║  ✓ Review staged changes before every commit                 ║
+# ║  ✗ Never commit passwords, tokens or private credentials     ║
+# ║  ✗ Never commit unnecessary generated artifacts              ║
+# ╚══════════════════════════════════════════════════════════════╝
+
+# ───────────────────── END OF CONFIGURATION ─────────────────────
